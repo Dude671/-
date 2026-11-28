@@ -1,8 +1,8 @@
 {
-  "updatedAt": "17:51",
+  "updatedAt": "01:19",
   "steps": 0,
-  "stepGoal": 5760,
-  "bodyBattery": 26,
+  "stepGoal": 10000,
+  "bodyBattery": 0,
   "sleepHours": 0.0,
   "sleepScore": 0,
   "restingHr": 0,
