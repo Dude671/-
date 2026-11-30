@@ -1,11 +1,11 @@
 {
-  "updatedAt": "01:24",
-  "steps": 0,
-  "stepGoal": 10000,
-  "bodyBattery": 0,
+  "updatedAt": "08:30",
+  "steps": 2041,
+  "stepGoal": 5760,
+  "bodyBattery": 46,
   "sleepHours": 0.0,
   "sleepScore": 0,
-  "restingHr": 0,
+  "restingHr": 66,
   "lastActivityName": "Петербург Бег • 1.9 км",
   "lastActivitySub": "11 мин • 166.0 уд/мин",
   "hasActivityToday": false
